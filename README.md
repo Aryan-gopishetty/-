@@ -21,8 +21,14 @@ This is my personal portfolio website showcasing my **skills, projects, and achi
 ## 🛠️ Tech Stack
 - HTML5 – Structure  
 - CSS3 – Styling & animations  
-- JavaScript – Interactivity  
 
 ---
 
 ## 📁 Project Structure
+My-Portfolio/  <br>
+│── index.html <br>
+│── style.css <br>
+│── script.js <br>
+│── assets/ <br>
+│ ├── images/ <br>
+│ └── icons/ <br>
