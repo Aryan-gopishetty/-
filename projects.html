@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailed Projects | Gopishetty Aryan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html#home"><img src="assets/ga-logo.png" alt="GA Logo" class="nav-logo"></a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <ul id="nav-menu">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <h1>Detailed Projects</h1>
+        <p>In-depth look at my recent work and explorations.</p>
+    </section>
+
+    <!-- Project 1: Tic Tac Toe -->
+    <section id="tictactoe" class="project-detail">
+        <div class="project-detail-container">
+            <div class="project-image-large">
+                <img src="assets/tic-tac-toe.png" alt="Tic Tac Toe Gameplay">
+            </div>
+            <div class="project-info">
+                <h2>XO (Tic Tac Toe) Web Game</h2>
+                <div class="tech-tags">
+                    <span class="tech-tag"><i class="fab fa-html5"></i> HTML5</span>
+                    <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+                    <span class="tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+                </div>
+                <p>A classic, responsive Tic Tac Toe game built entirely with modern web technologies. This project
+                    demonstrates core DOM manipulation, event handling, and game logic implementation.</p>
+
+                <h3>Key Features</h3>
+                <ul>
+                    <li><strong>Interactive Grid:</strong> Dynamic 3x3 grid that responds to user clicks, toggling
+                        between Player 'O' and Player 'X'.</li>
+                    <li><strong>Win/Draw Detection:</strong> Built-in algorithm accurately detects horizontal, vertical,
+                        and diagonal winning states, as well as terminating in a draw when the board is full.</li>
+                    <li><strong>Visual Feedback:</strong> Winning cells are highlighted distinctly upon completion.</li>
+                    <li><strong>Game Reset:</strong> Instant game reset functionality clears the board and resets the
+                        turn queue effortlessly.</li>
+                </ul>
+
+                <div class="card-actions">
+                    <a href="https://github.com/Aryan-gopishetty/tic-tac-toe" target="_blank" class="outline-btn"><i
+                            class="fab fa-github"></i> Source Code</a>
+                    <a href="https://aryan-gopishetty.github.io/tic-tac-toe/" target="_blank" class="demo-btn"><i class="fas fa-gamepad"></i> Play Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project 2: Flappy Bird -->
+    <section id="flappybird" class="project-detail alternate-bg">
+        <div class="project-detail-container reverse-layout">
+            <div class="project-image-large">
+                <img src="assets/flappy-bird.png" alt="Flappy Bird Gameplay">
+            </div>
+            <div class="project-info">
+                <h2>Flappy Bird Desktop Game</h2>
+                <div class="tech-tags">
+                    <span class="tech-tag"><i class="fab fa-java"></i> Java</span>
+                    <span class="tech-tag"><i class="fas fa-desktop"></i> Java Swing</span>
+                    <span class="tech-tag"><i class="fas fa-object-group"></i> OOP</span>
+                </div>
+                <p>A desktop recreation of the classic Flappy Bird game. Built using Java's Swing UI toolkit to handle
+                    the graphical rendering, asset management, and the overall game loop.</p>
+
+                <h3>Key Features</h3>
+                <ul>
+                    <li><strong>Physics & Gravity:</strong> Custom physics simulation utilizing downward velocity
+                        components and gravity scaling for the Bird entity.</li>
+                    <li><strong>Collision Detection:</strong> Strict bounding-box intersection mathematics to calculate
+                        instances where the Bird hits a pipe or falls out of bounds.</li>
+                    <li><strong>Object Pooling/Generation:</strong> Spawns randomized pipe heights dynamically using
+                        Java Timers while storing them in lists.</li>
+                    <li><strong>Animation & Redraw Loop:</strong> Consistently repaints the graphical canvas at 60 FPS
+                        ensuring smooth flight and background scrolling.</li>
+                </ul>
+
+                <div class="card-actions">
+                    <a href="https://github.com/Aryan-gopishetty/flappy-bird" target="_blank" class="outline-btn"><i
+                            class="fab fa-github"></i> View Code</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            Follow me on
+            <a href="https://github.com/aryan-gopishetty" target="_blank"><i class="fab fa-github"></i> GitHub</a> |
+            <a href="https://linkedin.com/in/aryan-gopishetty" target="_blank"><i class="fab fa-linkedin"></i>
+                LinkedIn</a>
+        </p>
+    </footer>
+</body>
+
+</html>
